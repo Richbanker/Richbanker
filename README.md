@@ -2,30 +2,32 @@
   <img src="./assets/profile-banner.svg" alt="Илья Гажиенко — Frontend Developer" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/Richbanker#основные-проекты">Проекты и демо</a> ·
-  <a href="https://www.olgagazhienko.ru">Production-проект</a> ·
-  <a href="https://github.com/Richbanker?tab=repositories">Все репозитории</a>
-</p>
+**Middle Frontend Developer · React · TypeScript · Next.js · Redux Toolkit · Zustand**  
+Открыт к удалённой и гибридной работе.
 
-<p align="center">
-  <img src="https://vbr.nathanchung.dev/badge?page_id=Richbanker.Richbanker&text=Profile_Views" alt="Просмотры профиля" />
-</p>
+## Основные проекты
+
+### 1. Сайт рецептов · работающий продукт
+
+Развиваю магазин PDF-рецептов на Next.js и TypeScript. В мобильном каталоге добавил поиск по названию и категории, чтобы до нужного рецепта можно было добраться без прокрутки всего списка.
+
+[Открыть каталог и попробовать поиск](https://www.olgagazhienko.ru/catalog) · Исходный код закрыт.
+
+### 2. Dino Game · командная разработка
+
+Тимлид учебного проекта на React и TypeScript. Мой вклад: реализовал экраны начала и завершения игры, участвовал в ревью офлайн-режима.
+
+[Мой PR со Start и Game Over](https://github.com/suetin/dino-game/pull/26) · [Ревью офлайн-режима](https://github.com/suetin/dino-game/pull/29) · [Демо](https://dino-game-pi-black.vercel.app/game)
+
+### 3. Bookshelf · исправление навигации и тест
+
+Исправил возврат из карточки книги: при открытии по прямой ссылке кнопка «Назад» ведёт к поиску, при открытии из каталога сохраняется обычный возврат. Проверил переход в Chromium.
+
+[Код](https://github.com/Richbanker/Bookshelf) · [Слитый PR с описанием и проверками](https://github.com/Richbanker/Bookshelf/pull/43)
 
 ## Обо мне
 
-**Middle Frontend Developer** с опытом более 3 лет. Создаю интерфейсы и клиентские приложения на React и TypeScript: от административных панелей и аналитических дашбордов до SSR-приложений, Telegram Mini Apps и коммерческих сервисов с оплатой.
-
-Работаю с новым кодом и развиваю legacy-проекты. Проектирую состояние приложения, интегрирую REST API, создаю таблицы и визуализации, настраиваю тестирование, CI/CD и production-развёртывание.
-
-**Открыт к предложениям:** Middle / Middle+ Frontend Developer, удалённая или гибридная работа.
-
-## Результаты
-
-| Опыт | Влияние | Автоматизация | Портфолио |
-|---|---:|---:|---:|
-| 3+ года frontend-разработки | −30% времени на принятие решений | −25% трудозатрат на отчётность | 20+ публичных проектов |
-| React, TypeScript, Redux | Административные панели и аналитика | Отчёты и интеграции с API | Учебные, командные и продуктовые проекты |
+Разрабатываю интерфейсы на React и TypeScript: проектирую состояние приложений, интегрирую REST API, создаю таблицы и визуализации. Работаю с существующим кодом, добавляю тесты и довожу изменения до выпуска.
 
 ## Технологии
 
@@ -48,14 +50,10 @@
 
 **Инженерная практика:** REST API, SSR, WebSocket, Service Worker, Vitest, Jest, Testing Library, Playwright, Vite, Webpack, Git, Docker, CI/CD.
 
-## Основные проекты
-
-Откройте **код** и **демо** отдельно. Продакшен-магазин — действующий продукт; остальные ссылки показывают публичные учебные и портфолио-сценарии. В демо не требуется оформлять заказы или передавать ключи внешних сервисов.
+### Ещё проекты с демо
 
 | Проект | Что реализовано | Стек |
 |---|---|---|
-| **[PDF Recipes Store](https://www.olgagazhienko.ru)** | Коммерческий магазин PDF-рецептов: каталог, YooKassa, webhook, email, защищённая выдача файлов, SEO и production-мониторинг | Next.js, TypeScript, Supabase, YooKassa, R2, Resend |
-| **[Dino Game](https://github.com/Richbanker/dino-game)** · [Демо](https://dino-game-pi-black.vercel.app/game) | Командная Canvas-игра с SSR, авторизацией, форумом, лидербордом, offline-режимом и серверной частью. Роль: тимлид | React, TypeScript, Redux, Express, PostgreSQL, Docker |
 | **[Stellar Burger](https://github.com/Richbanker/react-burger)** · [Демо](https://richbanker.github.io/react-burger/) | Конструктор заказов, drag-and-drop, лента заказов, WebSocket, маршрутизация и тестирование пользовательских сценариев | React, TypeScript, Redux Toolkit, React DnD, Playwright |
 | **[TypeScript Messenger](https://github.com/Richbanker/middle.messenger.praktikum.yandex)** · [Демо](https://richbanker.github.io/middle.messenger.praktikum.yandex/) | Мессенджер без фреймворка: собственная компонентная модель, EventBus, Router, HTTP и WebSocket; приватные сценарии требуют входа | TypeScript, Vite, Handlebars, WebSocket |
 | **[PROGIS Map](https://github.com/Richbanker/PROGIS-Map)** · [Демо](https://richbanker.github.io/PROGIS-Map/) | Интерактивная карта с XYZ/WMS/WFS-слоями, GetFeatureInfo, GeoJSON и управлением порядком слоёв | React, TypeScript, Leaflet, Zustand, dnd-kit |
@@ -82,7 +80,6 @@
 | [Finance Mini App](https://github.com/Richbanker/Finance-Mini-App) | Учёт личных финансов и аналитика |
 | [Good Deeds Calendar](https://github.com/Richbanker/good-deeds-calendar) | Telegram Mini App для календаря добрых дел |
 | [DevGamify](https://github.com/Richbanker/DevGamify-) | Геймификация задач разработчика, XP, серии и достижения |
-| [Bookshelf](https://github.com/Richbanker/Bookshelf) | Каталог книг с Google Books API и пользовательскими списками |
 | [Game Inventory](https://github.com/Richbanker/game-inventory) | Управление игровым инвентарём и расчёт характеристик |
 | [Auto Shop](https://github.com/Richbanker/autoshop) | Каталог автомобилей с сортировкой, пагинацией и URL-state |
 | [Online Shop](https://github.com/Richbanker/online-shop) | Каталог, корзина, оформление и история заказов |
@@ -114,7 +111,7 @@
 
 ## English summary
 
-Middle Frontend Developer with 3+ years of experience building React and TypeScript applications. Experienced in state management, REST integrations, data visualization, SSR, testing, CI/CD and maintaining legacy code. Open to remote and hybrid frontend opportunities.
+Middle Frontend Developer building React and TypeScript applications. Experienced in state management, REST integrations, data visualization, SSR, testing, CI/CD and maintaining legacy code. Open to remote and hybrid frontend opportunities.
 
 ## Контакты
 
