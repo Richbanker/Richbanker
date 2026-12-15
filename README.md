@@ -23,7 +23,9 @@
 
 Исправил возврат из карточки книги: при открытии по прямой ссылке кнопка «Назад» ведёт к поиску, при открытии из каталога сохраняется обычный возврат. Проверил переход в Chromium.
 
-[Код](https://github.com/Richbanker/Bookshelf) · [Слитый PR с описанием и проверками](https://github.com/Richbanker/Bookshelf/pull/43)
+[**Открыть демо Bookshelf**](https://richbanker.github.io/Bookshelf/) · [Код](https://github.com/Richbanker/Bookshelf) · [Слитый PR с описанием и проверками](https://github.com/Richbanker/Bookshelf/pull/43)
+
+Что попробовать: найдите «Лев Толстой», перейдите на вторую страницу, откройте книгу и нажмите «Назад». Поиск вернётся на вторую страницу.
 
 ## Обо мне
 
