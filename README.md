@@ -29,7 +29,7 @@
 
 ## Обо мне
 
-Разрабатываю интерфейсы на React и TypeScript: проектирую состояние приложений, интегрирую REST API, создаю таблицы и визуализации. Работаю с существующим кодом, добавляю тесты и довожу изменения до выпуска.
+Пишу на React и TypeScript. В портфолио есть магазин на Next.js, командная игра на Canvas и проекты с поиском, картами и таблицами. Ниже можно открыть демо или посмотреть код.
 
 ## Технологии
 
@@ -52,68 +52,52 @@
 
 **Инженерная практика:** REST API, SSR, WebSocket, Service Worker, Vitest, Jest, Testing Library, Playwright, Vite, Webpack, Git, Docker, CI/CD.
 
-### Ещё проекты с демо
+## Ещё проекты с демо
 
-| Проект | Что реализовано | Стек |
+| Проект | Что можно посмотреть | Стек |
 |---|---|---|
-| **[Stellar Burger](https://github.com/Richbanker/react-burger)** · [Демо](https://richbanker.github.io/react-burger/) | Конструктор заказов, drag-and-drop, лента заказов, WebSocket, маршрутизация и тестирование пользовательских сценариев | React, TypeScript, Redux Toolkit, React DnD, Playwright |
-| **[TypeScript Messenger](https://github.com/Richbanker/middle.messenger.praktikum.yandex)** · [Демо](https://richbanker.github.io/middle.messenger.praktikum.yandex/) | Мессенджер без фреймворка: собственная компонентная модель, EventBus, Router, HTTP и WebSocket; приватные сценарии требуют входа | TypeScript, Vite, Handlebars, WebSocket |
-| **[PROGIS Map](https://github.com/Richbanker/PROGIS-Map)** · [Демо](https://richbanker.github.io/PROGIS-Map/) | Интерактивная карта с XYZ/WMS/WFS-слоями, GetFeatureInfo, GeoJSON и управлением порядком слоёв | React, TypeScript, Leaflet, Zustand, dnd-kit |
-| **[DataGrid Designer](https://github.com/Richbanker/UI-BUILDER)** · [Демо](https://ui-builder-green.vercel.app/) | Визуальный конструктор таблиц: колонки, фильтры, сортировка и агрегации | React, TypeScript, CI |
-| **[PulseBoard](https://github.com/Richbanker/pulseboard)** · [Демо](https://pulseboard-delta.vercel.app/) | Дашборд с потоком событий, графиками, состоянием подключения и адаптивным интерфейсом | React, TypeScript, Zustand, Recharts, WebSocket |
-| **[MAX Chat](https://github.com/Richbanker/green-api-max-chat)** · **[Demo](https://richbanker.github.io/green-api-max-chat/)** | Адаптивный интерфейс личной переписки через GREEN-API MAX | React 19, TypeScript, Vite, REST API |
+| **[Stellar Burgers](https://github.com/Richbanker/react-burger)** · [Собрать бургер](https://richbanker.github.io/react-burger/) | Добавьте булку и начинку: сумма пересчитается. На телефоне работает кнопка «В бургер», на компьютере можно перетаскивать ингредиенты. | React, TypeScript, Redux Toolkit, React DnD, Playwright |
+| **[TypeScript Messenger](https://github.com/Richbanker/middle.messenger.praktikum.yandex)** · [Демо: требуется вход](https://richbanker.github.io/middle.messenger.praktikum.yandex/) | Чат без React: собственные компоненты и маршрутизация, сообщения через WebSocket. Без входа доступен экран авторизации. | TypeScript, Vite, Handlebars, WebSocket |
+| **[PROGIS Map](https://github.com/Richbanker/PROGIS-Map)** · [Открыть карту](https://richbanker.github.io/PROGIS-Map/) | Включите и выключите слой OpenStreetMap. Проект также поддерживает WMS, WFS, GeoJSON и изменение порядка слоёв. | React, TypeScript, Leaflet, Zustand, dnd-kit |
+| **[DataGrid Designer](https://github.com/Richbanker/UI-BUILDER)** · [Настроить таблицу](https://ui-builder-green.vercel.app/) | Найдите строку, отсортируйте столбец, скройте его и верните через настройки. | React, TypeScript |
+| **[PulseBoard](https://github.com/Richbanker/pulseboard)** · [Посмотреть график](https://pulseboard-delta.vercel.app/) | График обновляется по мере поступления событий. В открытом демо поток симулируется, рядом виден статус подключения. | React, TypeScript, Zustand, Recharts, WebSocket |
+| **[MAX Chat](https://github.com/Richbanker/green-api-max-chat)** · [Демо: требуется GREEN-API](https://richbanker.github.io/green-api-max-chat/) | Интерфейс личной переписки в MAX. Без данных инстанса доступна форма подключения. | React, TypeScript, Vite, REST API |
 
 ## Другие проекты
 
-### Интерфейсы, дизайн-системы и визуализация
+### Интерфейсы и визуализация
 
-| Проект | Направление |
+| Проект | Что делает |
 |---|---|
-| [StyleLab](https://github.com/Richbanker/StyleLab) | Редактор дизайн-систем, интеграция с Figma API и Storybook |
-| [Historical Dates](https://github.com/Richbanker/Historical-dates) · [Демо](https://richbanker.github.io/Historical-dates/) | Интерактивный временной блок по техническому заданию |
-| [Z-score Line Chart](https://github.com/Richbanker/zscore-linechart) | Визуализация статистических данных |
-| [Map Assist](https://github.com/Richbanker/map-assist) | Работа с картами, местами, фильтрами и избранным |
-| [Amino Aligner](https://github.com/Richbanker/Amino-Aligner) | Визуализация аминокислотных последовательностей |
+| [StyleLab](https://github.com/Richbanker/StyleLab) | Импортирует компоненты через Figma API и позволяет редактировать их стили; документация компонентов в Storybook. |
+| [Historical Dates](https://github.com/Richbanker/Historical-dates/) · [Открыть шкалу времени](https://richbanker.github.io/Historical-dates/) | Переключайте темы, например кино и космос, и листайте события внутри выбранной темы. |
+| [Z-score Line Chart](https://github.com/Richbanker/zscore-linechart) · [Открыть график](https://zscore-linechart.vercel.app/) | Сравнивает UV и PV по семи страницам. Красные точки отмечают отклонения более чем на одно стандартное отклонение от среднего ряда. |
+| [Map Assist](https://github.com/Richbanker/map-assist) · [Открыть карту](https://map-assist.vercel.app/) | Найдите «кофе»: список мест рядом с картой отфильтруется по запросу. |
+| [Amino Aligner](https://github.com/Richbanker/Amino-Aligner) | Показывает две аминокислотные последовательности одинаковой длины и подсвечивает различия. |
 
-### Приложения и продуктовые прототипы
+### Приложения
 
-| Проект | Направление |
+| Проект | Что делает |
 |---|---|
-| [Finance Mini App](https://github.com/Richbanker/Finance-Mini-App) · [Демо](https://finance-mini-app.vercel.app/) | Учёт личных финансов и аналитика |
-| [Good Deeds Calendar](https://github.com/Richbanker/good-deeds-calendar) | Telegram Mini App для календаря добрых дел |
-| [DevGamify](https://github.com/Richbanker/DevGamify-) | Геймификация задач разработчика, XP, серии и достижения |
-| [Game Inventory](https://github.com/Richbanker/game-inventory) · [Демо](https://richbanker.github.io/game-inventory/) | Управление игровым инвентарём и расчёт характеристик |
-| [Auto Shop](https://github.com/Richbanker/autoshop) | Каталог автомобилей с сортировкой, пагинацией и URL-state |
-| [Online Shop](https://github.com/Richbanker/online-shop) | Каталог, корзина, оформление и история заказов |
+| [Finance Mini App](https://github.com/Richbanker/Finance-Mini-App) · [Открыть журнал](https://finance-mini-app.vercel.app/) | Добавьте доход или расход: баланс пересчитается, а запись появится в списке. Есть фильтры по операциям. |
+| [Good Deeds Calendar](https://github.com/Richbanker/good-deeds-calendar) | В календаре можно отметить поступок, выбрать эмодзи и сохранить запись на устройстве. Проект рассчитан на Telegram Mini Apps. |
+| [DevGamify](https://github.com/Richbanker/DevGamify-) · [Открыть квесты](https://dev-gamify.vercel.app/) | Добавьте свой квест на день или неделю. На панели видны опыт, уровень и серия активных дней. |
+| [Game Inventory](https://github.com/Richbanker/game-inventory) · [Открыть инвентарь](https://richbanker.github.io/game-inventory/) | Добавьте предмет и измените его количество: инвентарь сохранится после перезагрузки. |
+| [AutoShop](https://github.com/Richbanker/autoshop) · [Открыть каталог авто](https://autoshop-azure.vercel.app/) | Сортировка и номер страницы сохраняются в ссылке. Сейчас демо показывает примерные данные, продаж нет. |
+| [Online Shop](https://github.com/Richbanker/online-shop) · [Открыть каталог товаров](https://online-shop-delta-gilt.vercel.app/) | Можно выбрать категорию, отсортировать товары и собрать корзину. Реальных покупок в демо нет. |
 
-### Компоненты и управление состоянием
+### Редакторы и списки задач
 
-| Проект | Направление |
+| Проект | Что делает |
 |---|---|
-| [Parameter Editor](https://github.com/Richbanker/Parameter-Editor) | Drag-and-drop, история изменений, Zustand и валидация |
-| [Param Editor](https://github.com/Richbanker/param-editor) | Типизированный React-компонент редактора параметров |
-| [SPA Task Manager](https://github.com/Richbanker/SPA_TASK) | Управление задачами через Redux Toolkit |
-| [Vue Todo](https://github.com/Richbanker/vue3-todo-vuex-ts) | Vue 3, TypeScript и Vuex |
-
-## Что умею решать
-
-- проектировать масштабируемые React-интерфейсы и состояние приложения;
-- интегрировать REST API, WebSocket, платежи и внешние сервисы;
-- создавать таблицы, фильтры, графики, карты и административные панели;
-- переносить JavaScript-код на TypeScript и развивать legacy-проекты;
-- настраивать SSR, Service Worker, CSP, тесты, Docker и CI/CD;
-- вести командную разработку и отвечать за архитектурные решения.
-
-## Сейчас в фокусе
-
-- развитие production-магазина PDF-рецептов;
-- завершение учебных проектов React Burger и TypeScript Messenger;
-- развитие практики Next.js, SSR, тестирования и frontend-архитектуры;
-- поиск позиции Middle / Middle+ Frontend Developer.
+| [Parameter Editor](https://github.com/Richbanker/Parameter-Editor) | Редактирует параметры модели: строки можно перетаскивать, изменения отменять и повторять. |
+| [Param Editor](https://github.com/Richbanker/param-editor) | Компонент по ТЗ: строит поля по списку параметров, а `getModel()` возвращает модель с изменёнными значениями. |
+| [SPA Task Manager](https://github.com/Richbanker/SPA_TASK) | Хранит задачи в Redux Toolkit и сортирует их по дате или приоритету. |
+| [Vue Todo](https://github.com/Richbanker/vue3-todo-vuex-ts) · [Открыть список задач](https://vue3-todo-vuex-ts.vercel.app/) | Добавьте задачу, отметьте её выполненной и переключите фильтр. Список хранится в Vuex. |
 
 ## English summary
 
-Middle Frontend Developer building React and TypeScript applications. Experienced in state management, REST integrations, data visualization, SSR, testing, CI/CD and maintaining legacy code. Open to remote and hybrid frontend opportunities.
+Frontend developer focused on React and TypeScript. My portfolio includes a Next.js recipe store, a team-built Canvas game, and apps for search, maps and data tables. I’m open to remote and hybrid work.
 
 ## Контакты
 
