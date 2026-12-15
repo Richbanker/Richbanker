@@ -70,7 +70,7 @@
 | Проект | Направление |
 |---|---|
 | [StyleLab](https://github.com/Richbanker/StyleLab) | Редактор дизайн-систем, интеграция с Figma API и Storybook |
-| [Historical Dates](https://github.com/Richbanker/Historical-dates) | Интерактивный временной блок по техническому заданию |
+| [Historical Dates](https://github.com/Richbanker/Historical-dates) · [Демо](https://richbanker.github.io/Historical-dates/) | Интерактивный временной блок по техническому заданию |
 | [Z-score Line Chart](https://github.com/Richbanker/zscore-linechart) | Визуализация статистических данных |
 | [Map Assist](https://github.com/Richbanker/map-assist) | Работа с картами, местами, фильтрами и избранным |
 | [Amino Aligner](https://github.com/Richbanker/Amino-Aligner) | Визуализация аминокислотных последовательностей |
@@ -79,10 +79,10 @@
 
 | Проект | Направление |
 |---|---|
-| [Finance Mini App](https://github.com/Richbanker/Finance-Mini-App) | Учёт личных финансов и аналитика |
+| [Finance Mini App](https://github.com/Richbanker/Finance-Mini-App) · [Демо](https://finance-mini-app.vercel.app/) | Учёт личных финансов и аналитика |
 | [Good Deeds Calendar](https://github.com/Richbanker/good-deeds-calendar) | Telegram Mini App для календаря добрых дел |
 | [DevGamify](https://github.com/Richbanker/DevGamify-) | Геймификация задач разработчика, XP, серии и достижения |
-| [Game Inventory](https://github.com/Richbanker/game-inventory) | Управление игровым инвентарём и расчёт характеристик |
+| [Game Inventory](https://github.com/Richbanker/game-inventory) · [Демо](https://richbanker.github.io/game-inventory/) | Управление игровым инвентарём и расчёт характеристик |
 | [Auto Shop](https://github.com/Richbanker/autoshop) | Каталог автомобилей с сортировкой, пагинацией и URL-state |
 | [Online Shop](https://github.com/Richbanker/online-shop) | Каталог, корзина, оформление и история заказов |
 
